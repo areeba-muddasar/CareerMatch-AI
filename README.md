@@ -37,7 +37,6 @@ The output is generated as JSON and validated using Pydantic.
 - Python
 - Streamlit
 - Groq API
-- Llama 3.3 70B
 - Pydantic
 - PyPDF
 - python-dotenv
